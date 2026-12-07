@@ -1,0 +1,51 @@
+company_name,domain,vendor,service_category,processed_in,auth_label,hosting_platform,primary_cloud,dora_label,status,source
+Prezi,prezi.com,Allpago,Payments and Billing,United Kingdom,Enterprise Companies,Cloudflare,Amazon Web Services,EU DORA Regulated,listed,https://prezi.com/legal/subprocessors/
+FastSpring,fastspring.com,Sift,Payments and Billing,United Kingdom,Enterprise Companies,Nginx,Amazon Web Services,EU DORA Regulated,listed,https://fastspring.com/terms-use/subprocessors/
+Fly,fly.io,Plain,Support and Messaging,United Kingdom,Enterprise Companies,Nginx,Amazon Web Services,EU DORA Regulated,listed,https://fly.io/legal/sub-processors/
+Pitchero,pitchero.com,GoCardless,Payments and Billing,United Kingdom,High Authority Companies,Apache,Amazon Web Services,EU DORA Regulated,listed,https://www.pitchero.com/sub-processors
+Grabyo,grabyo.com,Team Signable Ltd,Legal and Compliance,United Kingdom,High Authority Companies,Nginx,Amazon Web Services,EU DORA Regulated,listed,https://about.grabyo.com/gdpr-subprocessors/
+WorkWave,workwave.com,Gearset,CRM and Sales,United Kingdom,High Authority Companies,Cloudflare,Amazon Web Services,EU DORA Regulated,listed,https://www.workwave.com/dpa-sub-processors
+Cledara Limited,cledara.com,Atlassian,DevTools and CI,United Kingdom,High Authority Companies,Cloudflare,Amazon Web Services,EU DORA Regulated,listed,https://trust.cledara.com/subprocessors
+Instatus,instatus.com,Paddle,Payments and Billing,United Kingdom,High Authority Companies,Vercel,Amazon Web Services,EU DORA Regulated,listed,https://instatus.com/he/policies/subprocessors
+CloudM,cloudm.io,Jira,DevTools and CI,United Kingdom,High Authority Companies,Cloudflare,Anthropic,EU DORA Regulated,listed,https://www.cloudm.io/legal/sub-processors
+Bedrock Learning,bedrocklearning.org,SendGrid,Email and Marketing,United Kingdom,High Authority Companies,Netlify,Microsoft Azure,EU DORA Regulated,listed,https://bedrocklearning.org/sub-processors/
+Bluebeam,bluebeam.com,Coupa,Payments and Billing,United Kingdom,High Authority Companies,Cloudflare,Amazon Web Services,EU DORA Regulated,listed,https://www.bluebeam.com/legal/subprocessor/
+Bluebeam,bluebeam.com,Eventbrite,Support and Messaging,United Kingdom,High Authority Companies,Cloudflare,Amazon Web Services,EU DORA Regulated,listed,https://www.bluebeam.com/legal/subprocessor/
+Bluebeam,bluebeam.com,Jamf,Auth and Security,United Kingdom,High Authority Companies,Cloudflare,Amazon Web Services,EU DORA Regulated,listed,https://www.bluebeam.com/legal/subprocessor/
+Bluebeam,bluebeam.com,NetSuite,Payments and Billing,United Kingdom,High Authority Companies,Cloudflare,Amazon Web Services,EU DORA Regulated,listed,https://www.bluebeam.com/legal/subprocessor/
+Spun Unterauftragsverarbeiter,com.de,Speechmatics,Meeting and Voice AI,United Kingdom,High Authority Companies,,Google Cloud,EU DORA Regulated,listed,https://spun.com.de/privacy/subprocessors/
+Financial Software Ltd.,azurewebsites.net,Sugar CRM,Email and Marketing,United Kingdom,Established Companies,,Zendesk,EU DORA Regulated,listed,https://fslwebsite01-gpdxf8btb7ggbcbq.uksouth-01.azurewebsites.net/platform/third-party-sub-processors/
+LCP,lcp.com,Crown Agents Bank Limited,Payments and Billing,United Kingdom,Established Companies,Cloudflare,OpenAI,EU DORA Regulated,listed,https://www.lcp.com/en/list-of-subprocessors
+Mainteny,mainteny.com,GoCardless,Payments and Billing,United Kingdom,Established Companies,Cloudflare,Amazon Web Services,EU DORA Regulated,listed,https://www.mainteny.com/subprocessors
+"Ativion, Safeguard. Connect. Defend.",ativion.com,Voodo SMS Ltd,Support and Messaging,United Kingdom,Verified Companies,,Amazon Web Services,EU DORA Regulated,listed,https://www.ativion.com/legal/sub-processor/
+BillBjorn,billbjorn.com,Sage Accounting,Payments and Billing,United Kingdom,Verified Companies,,Amazon Web Services,EU DORA Regulated,listed,https://www.billbjorn.com/gdpr/subprocessors/
+Boom,useboom.ai,Ably Realtime Ltd.,Support and Messaging,United Kingdom,Verified Companies,,Amazon Web Services,EU DORA Regulated,listed,https://www.useboom.ai/subprocessors
+Boostlyconnect,boostlyconnect.com,Cloudways,Support and Messaging,United Kingdom,Verified Companies,,Stripe,EU DORA Regulated,listed,https://boostlyconnect.com/sub-processors
+Brightsg,brightsg.com,UniPASS,Payments and Billing,United Kingdom,Verified Companies,,Amazon Web Services,EU DORA Regulated,listed,https://brightsg.com/legal/subprocessors
+Call Handling,callhandling.co.uk,TextAnywhere,Support and Messaging,United Kingdom,Verified Companies,,Amazon Web Services,EU DORA Regulated,listed,https://www.callhandling.co.uk/about/subprocessors_list/
+Charitysuite,charitysuite.com,Evalian,Auth and Security,United Kingdom,Verified Companies,,Amazon Web Services,EU DORA Regulated,listed,https://charitysuite.com/third-party-sub-processors/
+ClearCourse,clearcourse.co.uk,Voipfone / Vonage Business Ltd,Meeting and Voice AI,United Kingdom,Verified Companies,,Amazon Web Services,EU DORA Regulated,listed,https://clearcourse.co.uk/dataprocessing/subprocessors/
+ClearCourse,clearcourse.co.uk,ITQ Solutions Ltd,CRM and Sales,United Kingdom,Verified Companies,,Amazon Web Services,EU DORA Regulated,listed,https://clearcourse.co.uk/dataprocessing/subprocessors/
+ClearCourse,clearcourse.co.uk,CIMS,Support and Messaging,United Kingdom,Verified Companies,,Amazon Web Services,EU DORA Regulated,listed,https://clearcourse.co.uk/dataprocessing/subprocessors/
+Diglot.ai,diglot.ai,Paddle,Payments and Billing,United Kingdom,Verified Companies,,Amazon Web Services,EU DORA Regulated,listed,https://diglot.ai/subprocessors
+Energise,energise.com,SystemsLink,Email and Marketing,United Kingdom,Verified Companies,,Cloudflare,EU DORA Regulated,listed,https://www.energise.com/gdpr-sub-processor-list/
+Hrpartner,hrpartner.io,Zamzar,Legal and Compliance,United Kingdom,Verified Companies,,Amazon Web Services,EU DORA Regulated,listed,https://www.hrpartner.io/subprocessors.html
+Lyyli.ai,lyyli.ai,Zernio,Analytics and Observability,United Kingdom,Verified Companies,,Anthropic,EU DORA Regulated,listed,https://www.lyyli.ai/legal/annex-5-subprocessors
+Medicus Health,medicus.health,Zendesk,Support and Messaging,United Kingdom,Verified Companies,,Amazon Web Services,EU DORA Regulated,listed,https://trust.medicus.health/assets/documents/data-sub-processors-register.html
+MyCustomsInfo®,mycustomsinfo.com,DocuSign,Legal and Compliance,United Kingdom,Verified Companies,,Amazon Web Services,EU DORA Regulated,listed,https://mycustomsinfo.com/legal/sub-processors
+Nami ML,nami.ml,Attio,CRM and Sales,United Kingdom,Verified Companies,,Amazon Web Services,EU DORA Regulated,listed,https://www.nami.ml/legal/subprocessors/
+Natterbox,natterbox.com,Curious Cognition,Email and Marketing,United Kingdom,Verified Companies,,Amazon Web Services,EU DORA Regulated,listed,https://docs.natterbox.com/docs/natterbox-sub-processors
+Orbit Commerce,orbitcommerce.net,Ideal Postcodes,Payments and Billing,United Kingdom,Verified Companies,,Amazon Web Services,EU DORA Regulated,listed,https://orbitcommerce.net/subprocessors
+OrdoLux,ordolux.co.uk,Stripe,Payments and Billing,United Kingdom,Verified Companies,,Google Cloud,EU DORA Regulated,listed,https://www.ordolux.co.uk/subprocessors/
+Our Cat Herder,ourcatherder.com,EmailOctopus,Email and Marketing,United Kingdom,Verified Companies,,Amazon Web Services,EU DORA Regulated,listed,https://www.ourcatherder.com/subprocessors
+PAVE,pave.ai,Snyk,Auth and Security,United Kingdom,Verified Companies,,Amazon Web Services,EU DORA Regulated,listed,https://pave.ai/docs/other-resources/policies/service-delivery-sub-processors-and-processors/
+PropertyGoose,propertygoose.co.uk,Legal for Landlords Limited,Legal and Compliance,United Kingdom,Verified Companies,,Stripe,EU DORA Regulated,listed,https://www.propertygoose.co.uk/sub-processors
+RaffleX Home,rafflex.io,Plain,Support and Messaging,United Kingdom,Verified Companies,,Amazon Web Services,EU DORA Regulated,listed,https://rafflex.io/sub-processors
+Reverse Contact,reversecontact.com,GoCardless,Payments and Billing,United Kingdom,Verified Companies,,Amazon Web Services,EU DORA Regulated,listed,https://www.reversecontact.com/legal/subprocessors
+Silverbean,silverbean.com,Cobry,Support and Messaging,United Kingdom,Verified Companies,,Google Cloud,EU DORA Regulated,listed,https://silverbean.com/sub-processors/
+tracezilla,tracezilla.com,CookieYes,Legal and Compliance,United Kingdom,Verified Companies,,Stripe,EU DORA Regulated,listed,https://www.tracezilla.com/en/gdpr-sub-processors
+tupi.solutions,tupi.solutions,Xero,Payments and Billing,United Kingdom,Verified Companies,,Amazon Web Services,EU DORA Regulated,listed,https://www.tupi.solutions/subprocessors/
+Volcano,volcano.dev,Plain,Support and Messaging,United Kingdom,Verified Companies,,Amazon Web Services,EU DORA Regulated,listed,https://volcano.dev/legal/subprocessors
+المعالجون الفرعيون لدى Spun,spun.ae,Speechmatics,Meeting and Voice AI,United Kingdom,Verified Companies,,Google Cloud,EU DORA Regulated,listed,https://spun.ae/privacy/subprocessors/
+LexisNexis,lexisnexis.com,Concentrix,Support and Messaging,United Kingdom,Enterprise Companies,Apache,Amazon Web Services,EU DORA Regulated,listed,https://www.lexisnexis.com/global/privacy/en/subprocessor.page
+RingCentral,ringcentral.com,Applies RingCentral AI WFM,Auth and Security,United Kingdom,Enterprise Companies,Cloudflare,,EU DORA Regulated,listed,https://www.ringcentral.com/legal/dpa-subprocessor-list.html
